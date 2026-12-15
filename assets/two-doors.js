@@ -260,7 +260,7 @@
     const switchHtml = isMotion
       ? `<a href="index.html" data-bar-link="navy" aria-current="${isNavyBar}">Navy bar</a><a href="white-bar.html" data-bar-link="white" aria-current="${!isNavyBar}">White bar</a>`
       : tabs.map(([k, lbl]) => `<a href="${u(k)}" aria-current="${v === k}">${lbl}</a>`).join('');
-    bar.insertAdjacentHTML('beforeend', `<span class="td-review">${switchHtml}<button type="button" data-shuffle>Next consultant</button></span>`);
+    bar.insertAdjacentHTML('beforeend', `<span class="td-review">${switchHtml}<button type="button" data-shuffle>Next person</button></span>`);
     const syncBarLinks = () => {
       if (!isMotion || !person) return;
       $$('[data-bar-link]', bar).forEach(a => {
